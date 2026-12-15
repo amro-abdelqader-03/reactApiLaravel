@@ -4,7 +4,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import axios from "axios";
 
-function Home() {
+function Dashboard() {
 
     let [products, setProducts] = useState([]);
     // fetching data from the backend API
@@ -94,4 +94,4 @@ function Home() {
     );
 }
 
-export default Home;
+export default Dashboard;
